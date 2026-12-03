@@ -6,6 +6,34 @@
     <description>Updates for Whisk.</description>
     <language>en</language>
     <item>
+      <title>Version 0.91.0</title>
+      <pubDate>Thu, 03 Dec 2026 07:45:40 +0000</pubDate>
+      <sparkle:version>2382</sparkle:version>
+      <sparkle:shortVersionString>0.91.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## 0.91.0 — 2026-12-03
+
+### Features
+
+- **notes:** size headings as Linear's, three levels only (WH-354)
+- **notes:** let a short note scroll its title away (WH-355)
+
+### Bug Fixes
+
+- **notes:** keep H4 to H6 as typed text, hashes shown (WH-354)
+- **notes:** reveal every line of a match below the find bar (WH-355)
+- **notes:** move a match only when the find bar covers it (WH-355)
+- **notes:** give unstyled heading levels the body's block rhythm (WH-354)
+- **notes:** set H4 to H6 exactly as the body (WH-354)
+- **notes:** reveal a Find match below the find bar (WH-355)
+
+### Reverts
+
+- **notes:** reveal every line of a match below the find bar (WH-355)
+</description>
+      <enclosure url="https://github.com/f6511/whisk-releases/releases/download/v0.91.0/Whisk-0.91.0.zip" length="23117025" type="application/octet-stream" sparkle:edSignature="Cp/y754kw+UuiHZblCaJJ9mitDO/GaLJWqOr4V3bcxwaRDTDXTKc4QfqTxFqowkXipDTJREpjDiWkW1YP07IDQ==" />
+    </item>
+    <item>
       <title>Version 0.90.1</title>
       <pubDate>Thu, 26 Nov 2026 18:48:59 +0000</pubDate>
       <sparkle:version>2371</sparkle:version>
