@@ -6,6 +6,23 @@
     <description>Updates for Whisk.</description>
     <language>en</language>
     <item>
+      <title>Version 0.91.1</title>
+      <pubDate>Sat, 05 Dec 2026 08:17:25 +0000</pubDate>
+      <sparkle:version>2394</sparkle:version>
+      <sparkle:shortVersionString>0.91.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## 0.91.1 — 2026-12-05
+
+### Bug Fixes
+
+- **notes:** keep an older transcript's setups when a recording is added
+- **notes, agenda, settings:** act on saves History put back (WH-329 review)
+- **history:** put a change back when History can't save it (WH-337)
+- **notes:** keep the transcript's engine when a retry after a relaunch fails (WH-330)
+</description>
+      <enclosure url="https://github.com/f6511/whisk-releases/releases/download/v0.91.1/Whisk-0.91.1.zip" length="23113006" type="application/octet-stream" sparkle:edSignature="oArHJ1aJO5HjlCZpygOPM9av04WTgDRx0jiWMZFxoLH8lBITyTiCZMSD3ZCy70mE5i4CL7VmujrcljuSF6DmCw==" />
+    </item>
+    <item>
       <title>Version 0.91.0</title>
       <pubDate>Thu, 03 Dec 2026 07:45:40 +0000</pubDate>
       <sparkle:version>2382</sparkle:version>
