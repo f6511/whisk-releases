@@ -6,6 +6,20 @@
     <description>Updates for Whisk.</description>
     <language>en</language>
     <item>
+      <title>Version 0.91.2</title>
+      <pubDate>Sun, 06 Dec 2026 09:05:05 +0000</pubDate>
+      <sparkle:version>2397</sparkle:version>
+      <sparkle:shortVersionString>0.91.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## 0.91.2 — 2026-12-06
+
+### Bug Fixes
+
+- **meetings:** offer invitations that name the user by another address (WH-357)
+</description>
+      <enclosure url="https://github.com/f6511/whisk-releases/releases/download/v0.91.2/Whisk-0.91.2.zip" length="23113620" type="application/octet-stream" sparkle:edSignature="8GhBseNVFB1AwYhNT21MDrd44FR6+iXj0EpLvkxRyIZ30U6k76YLXJ8cYlTonkzNoFVrTeXeQlEqkqtyFIX0Dw==" />
+    </item>
+    <item>
       <title>Version 0.91.1</title>
       <pubDate>Sat, 05 Dec 2026 08:17:25 +0000</pubDate>
       <sparkle:version>2394</sparkle:version>
